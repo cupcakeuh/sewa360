@@ -139,6 +139,15 @@ const destinations = [
       "https://cloud-sg.insta360.com/share/sg/4k6j4r5S9K2z5e2A5307420672",
     ],
   },
+  {
+    name: "Shared 360° Photos",
+    category: "Google Photos",
+    description: "Open the shared Google Photos album and explore the uploaded 360° campus photos.",
+    image: "photo-1497366811353-6870744d04b2",
+    tours: [
+      "https://photos.app.goo.gl/rrbANufQ4pYmWFPUA",
+    ],
+  },
 ];
 
 const scenePanel = document.querySelector("#scene-panel");
